@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
+      "*.csv": {
+        loaders: ["raw-loader"],
+        as: "*.js",
+      },
     },
   },
 };

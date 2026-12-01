@@ -22,3 +22,11 @@ body {
   color: var(--foreground);
   font-family: PT-Sans-Narrow;
 }
+
+table {
+  width: 100%;
+}
+
+table td {
+  word-wrap: break-word;
+}
